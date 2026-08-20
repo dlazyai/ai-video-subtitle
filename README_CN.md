@@ -39,8 +39,8 @@ python setup_env.py
 
 Windows 下用 `OneKeyStart_uv.bat` 启动，或者：
 
-```bash
-.venv/bin/streamlit run st.py
+```powershell
+.venv\Scripts\streamlit.exe run st.py
 ```
 
 ### 方式 B —— conda

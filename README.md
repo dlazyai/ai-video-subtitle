@@ -42,10 +42,10 @@ cd ai-video-subtitle
 python setup_env.py
 ```
 
-Then start it with `OneKeyStart_uv.bat` on Windows, or:
+Then start it with `OneKeyStart_uv.bat` on Windows, or run:
 
-```bash
-.venv/bin/streamlit run st.py
+```powershell
+.venv\Scripts\streamlit.exe run st.py
 ```
 
 ### Option B — conda
