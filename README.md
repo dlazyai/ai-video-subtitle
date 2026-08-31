@@ -37,7 +37,7 @@ Drop in a video file or a YouTube link, and the pipeline runs:
 ### Option A — uv (no Anaconda needed)
 
 ```bash
-git clone https://github.com/dlazyai/ai-video-subtitle.git
+git clone https://github.com/dlazy-ai/ai-video-subtitle.git
 cd ai-video-subtitle
 python setup_env.py
 ```
@@ -51,7 +51,7 @@ Then start it with `OneKeyStart_uv.bat` on Windows, or:
 ### Option B — conda
 
 ```bash
-git clone https://github.com/dlazyai/ai-video-subtitle.git
+git clone https://github.com/dlazy-ai/ai-video-subtitle.git
 cd ai-video-subtitle
 conda create -n ai-video-subtitle python=3.10 -y
 conda activate ai-video-subtitle

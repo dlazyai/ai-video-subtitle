@@ -32,7 +32,7 @@
 ### 方式 A —— uv（不需要 Anaconda）
 
 ```bash
-git clone https://github.com/dlazyai/ai-video-subtitle.git
+git clone https://github.com/dlazy-ai/ai-video-subtitle.git
 cd ai-video-subtitle
 python setup_env.py
 ```
@@ -46,7 +46,7 @@ Windows 下用 `OneKeyStart_uv.bat` 启动，或者：
 ### 方式 B —— conda
 
 ```bash
-git clone https://github.com/dlazyai/ai-video-subtitle.git
+git clone https://github.com/dlazy-ai/ai-video-subtitle.git
 cd ai-video-subtitle
 conda create -n ai-video-subtitle python=3.10 -y
 conda activate ai-video-subtitle
